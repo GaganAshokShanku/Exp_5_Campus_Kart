@@ -5,302 +5,141 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CampusKart - College Shopping</title>
-
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-slate-100 font-sans">
+<body class="bg-rose-50 font-sans">
 
-    <!-- NAVBAR -->
-    <nav class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
-
-        <h1 class="text-2xl font-bold text-white">
-            Campus<span class="text-emerald-400">Kart</span>
+    <nav class="bg-rose-900 text-white px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold">
+            Campus<span class="text-pink-300">Kart</span>
         </h1>
 
         <div class="flex gap-6">
-            <a href="#home" class="hover:text-emerald-400">Home</a>
-            <a href="#products" class="hover:text-emerald-400">Shop</a>
-            <a href="#benefits" class="hover:text-emerald-400">About</a>
-            <a href="#footer" class="hover:text-emerald-400">Contact</a>
-            <a href="#products" class="hover:text-emerald-400">Cart (0)</a>
+            <a href="#home" class="hover:text-pink-300">Home</a>
+            <a href="#products" class="hover:text-pink-300">Shop</a>
+            <a href="#benefits" class="hover:text-pink-300">About</a>
+            <a href="#footer" class="hover:text-pink-300">Contact</a>
+            <a href="#products" class="hover:text-pink-300">Cart (0)</a>
         </div>
-
     </nav>
 
-
-    <!-- SALE BANNER -->
-    <section id="home"
-        class="bg-emerald-700 text-white px-8 py-16 flex flex-col md:flex-row justify-between items-center gap-8">
-
+    <section id="home" class="bg-rose-700 text-white px-8 py-16 flex flex-col md:flex-row justify-between items-center gap-8">
         <div class="text-center md:text-left">
-
             <h2 class="text-4xl md:text-5xl font-bold mb-4">
                 College Mega Sale!
             </h2>
-
             <p class="text-lg mb-6">
                 Get up to 50% OFF on bags, books and accessories.
             </p>
-
-            <a href="#products"
-                class="inline-block bg-yellow-400 text-slate-900 px-6 py-3 rounded-lg font-bold hover:bg-yellow-300 transition">
+            <a href="#products" class="inline-block bg-yellow-300 text-rose-900 px-6 py-3 rounded-lg font-bold hover:bg-yellow-200 transition">
                 Shop Now
             </a>
-
         </div>
 
-        <div class="bg-white text-emerald-700 rounded-2xl p-10 shadow-xl text-center">
-
+        <div class="bg-white text-rose-700 rounded-2xl p-10 shadow-xl text-center">
             <h3 class="text-4xl font-extrabold">50% OFF</h3>
             <p class="mt-2 font-semibold">Limited Time Offer</p>
-
         </div>
-
     </section>
 
-
-    <!-- WHY SHOP WITH US -->
     <section id="benefits" class="px-6 py-8">
-
-        <h2 class="text-3xl font-bold text-center text-slate-800 mb-6">
+        <h2 class="text-3xl font-bold text-center text-rose-950 mb-6">
             Why Shop With Us?
         </h2>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-
             <div class="bg-white p-6 rounded-lg shadow text-center">
-                <h3 class="text-xl font-bold text-emerald-600">
-                    Free Delivery
-                </h3>
-                <p class="text-gray-500 mt-2">
-                    On orders above ₹499
-                </p>
+                <h3 class="text-xl font-bold text-rose-600">Free Delivery</h3>
+                <p class="text-gray-500 mt-2">On orders above ₹499</p>
             </div>
 
             <div class="bg-white p-6 rounded-lg shadow text-center">
-                <h3 class="text-xl font-bold text-emerald-600">
-                    7-Day Returns
-                </h3>
-                <p class="text-gray-500 mt-2">
-                    Easy product returns
-                </p>
+                <h3 class="text-xl font-bold text-rose-600">7-Day Returns</h3>
+                <p class="text-gray-500 mt-2">Easy product returns</p>
             </div>
 
             <div class="bg-white p-6 rounded-lg shadow text-center">
-                <h3 class="text-xl font-bold text-emerald-600">
-                    COD Available
-                </h3>
-                <p class="text-gray-500 mt-2">
-                    Pay when you receive
-                </p>
+                <h3 class="text-xl font-bold text-rose-600">COD Available</h3>
+                <p class="text-gray-500 mt-2">Pay when you receive</p>
             </div>
-
         </div>
-
     </section>
 
-
-    <!-- PRODUCTS SECTION -->
     <section id="products" class="px-6 py-10">
-
-        <h2 class="text-3xl font-bold text-center text-slate-800 mb-8">
+        <h2 class="text-3xl font-bold text-center text-rose-950 mb-8">
             Explore Our Products
         </h2>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
-
-            <!-- PRODUCT 1 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Backpack">
-
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500" class="w-full h-48 object-cover rounded-lg" alt="Backpack">
                 <h3 class="text-xl font-bold mt-4">College Backpack</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹799
-                    <span class="text-gray-400 line-through ml-2">₹1199</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹799 <span class="text-gray-400 line-through ml-2">₹1199</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
-
-            <!-- PRODUCT 2 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Notebooks">
-
+                <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=500" class="w-full h-48 object-cover rounded-lg" alt="Notebooks">
                 <h3 class="text-xl font-bold mt-4">Premium Notebooks</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹199
-                    <span class="text-gray-400 line-through ml-2">₹299</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹199 <span class="text-gray-400 line-through ml-2">₹299</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
-
-            <!-- PRODUCT 3 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Water Bottle">
-
+                <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500" class="w-full h-48 object-cover rounded-lg" alt="Water Bottle">
                 <h3 class="text-xl font-bold mt-4">Water Bottle</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹349
-                    <span class="text-gray-400 line-through ml-2">₹499</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹349 <span class="text-gray-400 line-through ml-2">₹499</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
-
-            <!-- PRODUCT 4 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Headphones">
-
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" class="w-full h-48 object-cover rounded-lg" alt="Headphones">
                 <h3 class="text-xl font-bold mt-4">Wireless Headphones</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹899
-                    <span class="text-gray-400 line-through ml-2">₹1299</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹899 <span class="text-gray-400 line-through ml-2">₹1299</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
-
-            <!-- PRODUCT 5 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Watch">
-
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" class="w-full h-48 object-cover rounded-lg" alt="Watch">
                 <h3 class="text-xl font-bold mt-4">Smart Watch</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹1499
-                    <span class="text-gray-400 line-through ml-2">₹1999</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹1499 <span class="text-gray-400 line-through ml-2">₹1999</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
-
-            <!-- PRODUCT 6 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Shoes">
-
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" class="w-full h-48 object-cover rounded-lg" alt="Shoes">
                 <h3 class="text-xl font-bold mt-4">Sports Shoes</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹1299
-                    <span class="text-gray-400 line-through ml-2">₹1799</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹1299 <span class="text-gray-400 line-through ml-2">₹1799</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
-
-            <!-- PRODUCT 7 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Camera">
-
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500" class="w-full h-48 object-cover rounded-lg" alt="Camera">
                 <h3 class="text-xl font-bold mt-4">Mini Camera</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹2499
-                    <span class="text-gray-400 line-through ml-2">₹2999</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹2499 <span class="text-gray-400 line-through ml-2">₹2999</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
-
-            <!-- PRODUCT 8 -->
             <div class="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition">
-
-                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=500"
-                    class="w-full h-48 object-cover rounded-lg"
-                    alt="Diary">
-
+                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=500" class="w-full h-48 object-cover rounded-lg" alt="Diary">
                 <h3 class="text-xl font-bold mt-4">Study Diary</h3>
-
-                <p class="text-emerald-600 font-bold mt-2">
-                    ₹249
-                    <span class="text-gray-400 line-through ml-2">₹399</span>
-                </p>
-
-                <button class="w-full bg-emerald-600 text-white py-2 rounded-lg mt-4 hover:bg-emerald-800">
-                    Add to Cart
-                </button>
-
+                <p class="text-rose-600 font-bold mt-2">₹249 <span class="text-gray-400 line-through ml-2">₹399</span></p>
+                <button class="w-full bg-rose-600 text-white py-2 rounded-lg mt-4 hover:bg-rose-800">Add to Cart</button>
             </div>
 
         </div>
-
     </section>
 
-
-    <!-- FOOTER -->
-    <footer id="footer" class="bg-slate-900 text-white text-center py-6">
-
-        <p class="text-sm">
-            © 2026 CampusKart. All Rights Reserved.
-        </p>
+    <footer id="footer" class="bg-rose-950 text-white text-center py-6">
+        <p class="text-sm">© 2026 CampusKart. All Rights Reserved.</p>
 
         <div class="mt-3 flex justify-center gap-6 text-sm">
-
-            <a href="#home" class="hover:text-emerald-400">Home</a>
-
-            <a href="#products" class="hover:text-emerald-400">Shop</a>
-
-            <a href="#benefits" class="hover:text-emerald-400">About Us</a>
-
+            <a href="#home" class="hover:text-pink-300">Home</a>
+            <a href="#products" class="hover:text-pink-300">Shop</a>
+            <a href="#benefits" class="hover:text-pink-300">About Us</a>
         </div>
-
     </footer>
 
 </body>
